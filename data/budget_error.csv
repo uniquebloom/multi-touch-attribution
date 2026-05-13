@@ -1,0 +1,6 @@
+model,MAE,RMSE
+last_touch,0.0611,0.0625
+time_decay,0.0749,0.0766
+linear,0.0774,0.0792
+markov_chain,0.0957,0.102
+first_touch,0.1296,0.1347
